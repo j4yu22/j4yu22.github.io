@@ -1,488 +1,86 @@
 [
   {
-    "objectID": "cleansing.html",
-    "href": "cleansing.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project1.html",
-    "href": "Cleansing_Projects/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project5.html",
-    "href": "Cleansing_Projects/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "ml.html",
-    "href": "ml.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Jay Underwood — Résumé",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page  | Download PDF\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "GitHub · LinkedIn"
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "title": "Jay Underwood — Résumé",
+    "section": "Education",
+    "text": "Education\nBrigham Young University–Idaho — Rexburg, Idaho\nBachelor of Science in Computer Science · Expected July 2027\nMinor: Software Development"
   },
   {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Jay Underwood — Résumé",
+    "section": "Experience",
+    "text": "Experience\n\nSonterraRX Pharmacy\nMedicine Delivery · San Antonio, Texas · July 2025–present\n\nDeliver prescriptions and communicate with patients to keep deliveries on schedule.\nMaintain efficient routes and a 97% successful delivery rate.\n\n\n\nHulme Orthodontics\nData Collection / Analyst · San Antonio, Texas · July 2023–April 2025\n\nAnalyzed patient records, pricing, discounts, and sales reports to support pricing decisions.\nUsed Python to automate data extraction from more than 18,000 patient records.\nReduced lookup time by 70%, saving more than 275 hours of manual work."
   },
   {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Jay Underwood — Résumé",
+    "section": "Projects",
+    "text": "Projects\n\nReading Sound Games\nSenior project · 2026\n\nBuilt and deployed a reading practice site with voice prompts, student profiles, assessments, and saved progress.\nUsed Python, JavaScript, PostgreSQL, and AWS to support the application.\nAdded feedback tools, automated checks, and database migrations.\n\nVisit the site\n\n\nJaffle Shop customer analysis\ndbt workshop · 2026\n\nBuilt tested dbt models in BigQuery to study customer visits, purchases, and spending.\nUsed Polars, Lets-Plot, and Quarto to present findings and propose a customer-retention test.\n\nView the report\n\n\nBrowser minigames\nSoftware Engineering Principles · Fall 2025\n\nWorked with a four-person team to plan, build, test, and deploy a browser games site.\nBuilt a homepage carousel and a Tic Tac Toe opponent using the minimax algorithm.\n\n\n\nSC Timer\nApplied Programming · Spring 2025\n\nBuilt a Rubik’s Cube timer with a four-person team using Flutter and Dart.\nDeveloped hold-to-start, tap-to-stop, fullscreen timing, and reset behavior.\n\n\n\nDungeons & Dragons dice roller\nPersonal project\n\nBuilt a JavaScript dice roller with modifiers, roll history, saved rolls, and custom dice.\nPublished the site with GitHub Pages.\n\nTry the dice roller"
   },
   {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Competition/project5.html",
-    "href": "Competition/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 5"
-    ]
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Jay Underwood — Résumé",
+    "section": "Skills",
+    "text": "Skills\nData: Python, SQL, Polars, dbt, BigQuery, Lets-Plot, Quarto, and Excel.\nDevelopment: JavaScript, HTML, CSS, C#, Dart, Flutter, FastAPI, and PostgreSQL.\nTools: Git, GitHub, GitHub Actions, Linux, and AWS.\nLanguages: English and Spanish."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Jay Underwood",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "I’m a computer science student at BYU–Idaho. I use Python and SQL to work with data and build software that solves practical problems. I’m interested in cloud infrastructure, data analysis, and web development.\nView my résumé Explore my projects"
   },
   {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Jay Underwood",
+    "section": "Selected work",
+    "text": "Selected work\n\n\nJaffle Shop customer analysis\nUsed dbt and BigQuery to compare repeat customers with one- and two-visit customers. Built tested data models and a report with charts to support a proposed drink-coupon test.\nSQL · dbt · BigQuery · Python · Quarto\nRead the project\n\n\nReading Sound Games\nBuilt a reading practice site with voice prompts, student profiles, a placement assessment, and saved progress. Deployed the site on AWS and added feedback tools to help improve it.\nPython · JavaScript · PostgreSQL · AWS\nRead the project"
   },
   {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "objectID": "index.html#what-i-work-with",
+    "href": "index.html#what-i-work-with",
+    "title": "Jay Underwood",
+    "section": "What I work with",
+    "text": "What I work with\nData: Python, SQL, Polars, dbt, BigQuery, Lets-Plot, and Quarto.\nSoftware: JavaScript, HTML, CSS, FastAPI, PostgreSQL, Git, Linux, and AWS.\nGitHub · LinkedIn"
   },
   {
-    "objectID": "Cleansing_Exploration/project4.html",
-    "href": "Cleansing_Exploration/project4.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "dbt workshop · 2026\nI built dbt models in BigQuery to compare repeat customers’ visits, purchases, and spending. I used Polars and Lets-Plot in a Jupyter notebook, then rendered it with Quarto to explain the patterns and propose a drink-coupon test. Key, relationship, and business-rule tests check the models.\nThe workshop sample has 128 customers and 686 orders across sixteen days at one location. Repeat customers have at least three observed orders. The report describes patterns in that sample; the coupon plan is a proposal that still needs testing.\nTools: SQL, dbt, BigQuery, Python, Polars, Lets-Plot, Jupyter, Quarto, and GitHub Pages.\nView the report View the code"
   },
   {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects.html#jaffle-shop-customer-analysis",
+    "href": "projects.html#jaffle-shop-customer-analysis",
+    "title": "Projects",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "dbt workshop · 2026\nI built dbt models in BigQuery to compare repeat customers’ visits, purchases, and spending. I used Polars and Lets-Plot in a Jupyter notebook, then rendered it with Quarto to explain the patterns and propose a drink-coupon test. Key, relationship, and business-rule tests check the models.\nThe workshop sample has 128 customers and 686 orders across sixteen days at one location. Repeat customers have at least three observed orders. The report describes patterns in that sample; the coupon plan is a proposal that still needs testing.\nTools: SQL, dbt, BigQuery, Python, Polars, Lets-Plot, Jupyter, Quarto, and GitHub Pages.\nView the report View the code"
   },
   {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 3"
-    ]
+    "objectID": "projects.html#reading-sound-games",
+    "href": "projects.html#reading-sound-games",
+    "title": "Projects",
+    "section": "Reading Sound Games",
+    "text": "Reading Sound Games\nSenior project · 2026\nI built a reading practice website with spoken instructions and microphone responses. Students take a placement assessment, work through missions, and earn coins and XP. Student profiles save progress, and signed-in users can send feedback through the site.\nThe site uses a Python FastAPI backend, PostgreSQL, and a JavaScript frontend. It runs on AWS EC2 with database migrations and GitHub deployment workflows. Azure Speech supports the activity audio and response grading. Feedback and audio testing are ongoing.\nTools: Python, FastAPI, JavaScript, HTML, CSS, PostgreSQL, AWS, Azure Speech, and GitHub Actions.\nVisit Reading Sound Games"
   },
   {
-    "objectID": "Machine_Learning/project4.html",
-    "href": "Machine_Learning/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project4.html",
-    "href": "Story_Telling/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project5.html",
-    "href": "Full_Stack/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project4.html",
-    "href": "Full_Stack/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project3.html",
-    "href": "Full_Stack/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project5.html",
-    "href": "Story_Telling/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project5.html",
-    "href": "Machine_Learning/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "competition.html",
-    "href": "competition.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "competition.html#title-2-header",
-    "href": "competition.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project5.html",
-    "href": "Cleansing_Exploration/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Competition/project4.html",
-    "href": "Competition/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project4.html",
-    "href": "Cleansing_Projects/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project3.html",
-    "href": "Cleansing_Projects/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 3"
-    ]
+    "objectID": "projects.html#dungeons-dragons-dice-roller",
+    "href": "projects.html#dungeons-dragons-dice-roller",
+    "title": "Projects",
+    "section": "Dungeons & Dragons dice roller",
+    "text": "Dungeons & Dragons dice roller\nPersonal project\nI built a browser-based dice roller with modifiers, roll history, saved rolls, and custom dice. The site uses HTML, CSS, and JavaScript and is hosted on GitHub Pages.\nTry the dice roller View the code"
   }
 ]
