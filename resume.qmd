@@ -1,91 +1,83 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Jay Underwood — Résumé"
+description: "Education, experience, projects, and technical skills of Jay Underwood."
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
-</div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+[GitHub](https://github.com/j4yu22) · [LinkedIn](https://www.linkedin.com/in/jayunderwood22/)
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**Brigham Young University–Idaho** — Rexburg, Idaho\
+Bachelor of Science in Computer Science · Expected July 2027\
+Minor: Software Development
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+## Experience
 
-- Sizar
+### SonterraRX Pharmacy
 
-`1667 - death`
-__Trinity College, Cambridge__
+**Medicine Delivery · San Antonio, Texas · July 2025–present**
 
-- Fellow
+- Deliver prescriptions and communicate with patients to keep deliveries on schedule.
+- Maintain efficient routes and a 97% successful delivery rate.
 
+### Hulme Orthodontics
 
+**Data Collection / Analyst · San Antonio, Texas · July 2023–April 2025**
 
-## Awards
+- Analyzed patient records, pricing, discounts, and sales reports to support pricing decisions.
+- Used Python to automate data extraction from more than 18,000 patient records.
+- Reduced lookup time by 70%, saving more than 275 hours of manual work.
 
-`2012`
-President, *Royal Society*, London, UK
+## Projects
 
-Associate, *French Academy of Science*, Paris, France
+### Reading Sound Games
 
+**Senior project · 2026**
 
+- Built and deployed a reading practice site with voice prompts, student profiles, assessments, and saved progress.
+- Used Python, JavaScript, PostgreSQL, and AWS to support the application.
+- Added feedback tools, automated checks, and database migrations.
 
-## Publications
+[Visit the site](https://readingsoundgames.com/)
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+### Jaffle Shop customer analysis
 
-### Journals
+**dbt workshop · 2026**
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+- Built tested dbt models in BigQuery to study customer visits, purchases, and spending.
+- Used Polars, Lets-Plot, and Quarto to present findings and propose a customer-retention test.
 
-`1669`
-Lectiones opticæ.
+[View the report](https://j4yu22.github.io/uni_workshop_jay-u/presentation/demo.html)
 
-etc. etc. etc.
+### Browser minigames
 
-### Patents
+**Software Engineering Principles · Fall 2025**
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Worked with a four-person team to plan, build, test, and deploy a browser games site.
+- Built a homepage carousel and a Tic Tac Toe opponent using the minimax algorithm.
 
+### SC Timer
 
-## Occupation
+**Applied Programming · Spring 2025**
 
-`1600`
-__Royal Mint__, London
+- Built a Rubik's Cube timer with a four-person team using Flutter and Dart.
+- Developed hold-to-start, tap-to-stop, fullscreen timing, and reset behavior.
 
-- Warden
-- Minted coins
+### Dungeons & Dragons dice roller
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+**Personal project**
 
+- Built a JavaScript dice roller with modifiers, roll history, saved rolls, and custom dice.
+- Published the site with GitHub Pages.
 
+[Try the dice roller](https://j4yu22.github.io/dndThings/)
 
-<!-- ### Footer
+## Skills
 
-Last updated: May 2013 -->
+**Data:** Python, SQL, Polars, dbt, BigQuery, Lets-Plot, Quarto, and Excel.
+
+**Development:** JavaScript, HTML, CSS, C#, Dart, Flutter, FastAPI, and PostgreSQL.
+
+**Tools:** Git, GitHub, GitHub Actions, Linux, and AWS.
+
+**Languages:** English and Spanish.

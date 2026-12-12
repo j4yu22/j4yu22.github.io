@@ -1,0 +1,36 @@
+---
+title: "Projects"
+description: "Selected data analysis and software projects by Jay Underwood."
+---
+
+## Jaffle Shop customer analysis
+
+**dbt workshop · 2026**
+
+I built dbt models in BigQuery to compare repeat customers' visits, purchases, and spending. I used Polars and Lets-Plot in a Jupyter notebook, then rendered it with Quarto to explain the patterns and propose a drink-coupon test. Key, relationship, and business-rule tests check the models.
+
+The workshop sample has 128 customers and 686 orders across sixteen days at one location. Repeat customers have at least three observed orders. The report describes patterns in that sample; the coupon plan is a proposal that still needs testing.
+
+**Tools:** SQL, dbt, BigQuery, Python, Polars, Lets-Plot, Jupyter, Quarto, and GitHub Pages.
+
+[View the report](https://j4yu22.github.io/uni_workshop_jay-u/presentation/demo.html){.btn .btn-primary} [View the code](https://github.com/j4yu22/uni_workshop_jay-u){.btn .btn-outline-primary}
+
+## Reading Sound Games
+
+**Senior project · 2026**
+
+I built a reading practice website with spoken instructions and microphone responses. Students take a placement assessment, work through missions, and earn coins and XP. Student profiles save progress, and signed-in users can send feedback through the site.
+
+The site uses a Python FastAPI backend, PostgreSQL, and a JavaScript frontend. It runs on AWS EC2 with database migrations and GitHub deployment workflows. Azure Speech supports the activity audio and response grading. Feedback and audio testing are ongoing.
+
+**Tools:** Python, FastAPI, JavaScript, HTML, CSS, PostgreSQL, AWS, Azure Speech, and GitHub Actions.
+
+[Visit Reading Sound Games](https://readingsoundgames.com/){.btn .btn-primary}
+
+## Dungeons & Dragons dice roller
+
+**Personal project**
+
+I built a browser-based dice roller with modifiers, roll history, saved rolls, and custom dice. The site uses HTML, CSS, and JavaScript and is hosted on GitHub Pages.
+
+[Try the dice roller](https://j4yu22.github.io/dndThings/){.btn .btn-primary} [View the code](https://github.com/j4yu22/dndThings){.btn .btn-outline-primary}

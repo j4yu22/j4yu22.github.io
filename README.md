@@ -1,18 +1,28 @@
-# BYUI DS Portfolio Template
-## Building a Quarto Portfolo
+# Jay Underwood's portfolio
 
-A template for a portfolio developed with Quarto and hosted on GitHub.
+A Quarto portfolio with my résumé and selected data and software projects.
 
-This is all configured so you only need to edit the source files in Quarto (.qmd). The website is generated and hosted automatically by GitHub.
+- Website: https://j4yu22.github.io/
+- Résumé: https://j4yu22.github.io/resume.html
 
-## Using this template
+Based on the [BYU–Idaho data science portfolio template](https://github.com/byuidatascience/datascience_portfolio).
 
-1. Click on green button "Use this Tempalte" -> "Create a new Repo"
+## Edit and preview
 
-1. Choose a name for your repository
+Edit `index.qmd`, `projects.qmd`, or `resume.qmd`, then run:
 
-1. Important: check 'Include all branches' when creating the repository (because we will need the gh-pages branch to host the website).
+```powershell
+quarto preview
+```
 
-1. Once your repo is created, remember to update the links to your GitHub repo in _quarto.yml, replacing every instance 'your_name'.
+To build the site locally:
 
-1. The first time you publish to your repo use this command line string `quarto publish gh-pages` in the vs code terminal.
+```powershell
+quarto render
+```
+
+## Publish
+
+Push changes to `main`. The Quarto Publish GitHub Action renders the site and pushes its output to `gh-pages`. GitHub Pages serves the root of that branch.
+
+The portfolio contains selected projects, not DS250 homework submissions.

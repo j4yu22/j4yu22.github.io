@@ -1,10 +1,43 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "Jay Underwood"
+subtitle: "Data science · Software development · Cloud infrastructure"
+toc: false
 ---
 
-# Title 1 Header
-## Title 2 Header
+::: {.intro}
+I'm a computer science student at BYU–Idaho. I use Python and SQL to work with data and build software that solves practical problems. I'm interested in cloud infrastructure, data analysis, and web development.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+[View my résumé](resume.qmd){.btn .btn-primary} [Explore my projects](projects.qmd){.btn .btn-outline-primary}
+:::
+
+## Selected work
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .project-card}
+### Jaffle Shop customer analysis
+
+Used dbt and BigQuery to compare repeat customers with one- and two-visit customers. Built tested data models and a report with charts to support a proposed drink-coupon test.
+
+**SQL · dbt · BigQuery · Python · Quarto**
+
+[Read the project](projects.qmd#jaffle-shop-customer-analysis)
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+### Reading Sound Games
+
+Built a reading practice site with voice prompts, student profiles, a placement assessment, and saved progress. Deployed the site on AWS and added feedback tools to help improve it.
+
+**Python · JavaScript · PostgreSQL · AWS**
+
+[Read the project](projects.qmd#reading-sound-games)
+:::
+:::
+
+## What I work with
+
+**Data:** Python, SQL, Polars, dbt, BigQuery, Lets-Plot, and Quarto.
+
+**Software:** JavaScript, HTML, CSS, FastAPI, PostgreSQL, Git, Linux, and AWS.
+
+[GitHub](https://github.com/j4yu22) · [LinkedIn](https://www.linkedin.com/in/jayunderwood22/)
